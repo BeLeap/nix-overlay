@@ -39,6 +39,7 @@ in {
   kmp-lsp = pinnedPkgs.callPackage ./pkgs/kmp-lsp.nix {};
   saml-tracer = pinnedPkgs.callPackage ./pkgs/saml-tracer.nix {};
   ste = pinnedPkgs.callPackage ./pkgs/ste.nix {};
+  slk = pinnedPkgs.callPackage ./pkgs/slk.nix {};
   ax-cli = pinnedPkgs.callPackage ./pkgs/ax-cli.nix {
     appleSdk = pinnedPkgs."apple-sdk";
   };
