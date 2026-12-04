@@ -96,6 +96,7 @@
               kmp-lsp
               saml-tracer
               ste
+              slk
               wezterm-upstream
               socratic-tutor-skill
               ;
