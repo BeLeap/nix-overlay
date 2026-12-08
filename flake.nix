@@ -30,7 +30,6 @@
     wezterm-flake = {
       url = "github:wezterm/wezterm?dir=nix";
       inputs.nixpkgs.follows = "nixpkgs";
-      inputs.flake-utils.follows = "flake-utils";
     };
     socratic-tutor = {
       url = "github:janestreet/agent_skills";
