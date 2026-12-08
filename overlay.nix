@@ -7,7 +7,7 @@
 }: final: prev: let
   wezterm-upstream = wezterm-flake.packages.${final.stdenv.hostPlatform.system}.default;
   wezterm =
-    if final.stdenv.isDarwin
+    if final.stdenv.hostPlatform.isDarwin
     then
       wezterm-upstream.overrideAttrs (old: {
         postFixup = (old.postFixup or "") + ''
